@@ -4,4 +4,12 @@ A web based property management application with connectors. All you need is to 
 * User base access role properties CRUD.
 * Properties based on environments.
 
+## Code Setup
+Clone using `git clone https://github.com/rajivdhoundiyal/propular.git`
+
+Run using `mvn clean spring-boot:run`
+
 Login Page
+URL `http://localhost:40051/#`
+User: user1
+Password: password1
